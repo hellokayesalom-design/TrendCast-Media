@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>hello bro — বাংলা ও English অনলাইন শপ</title>
+<meta name="description" content="hello bro — বাংলা ও English অনলাইন শপ। হেডফোন, ওয়াচ, জুতাসহ পণ্য কিনুন, ব্লগ পড়ুন, WhatsApp-এ যোগাযোগ করুন।">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F6FA;--s:#fff;--ink:#101A3A;--mut:#5B6585;--line:#E1E5F0;--sun:#FFD23F;--wa:#25D366;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1122;--s:#151C36;--ink:#EEF0F8;--mut:#9AA3C4;--line:#2A3354;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1122;--s:#151C36;--ink:#EEF0F8;--mut:#9AA3C4;--line:#2A3354;color-scheme:dark}
+*{box-sizing:inherit;margin:0}
+html{scroll-padding-top:calc(110px + env(safe-area-inset-top,0px))}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:16px/1.65 'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--s)}
+h1,h2,h3,.logo{font-family:'Baloo Da 2','Hind Siliguri',system-ui,sans-serif;line-height:1.15}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--s);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:8px 16px}
+.logo{font-size:1.7rem;font-weight:800;text-decoration:none;color:var(--ink)}
+.logo span{background:var(--sun);color:#101A3A;padding:0 8px;border-radius:8px;margin-left:4px}
+.act{display:flex;gap:8px;align-items:center}
+nav{display:flex;gap:2px;overflow-x:auto;width:100%;order:3}
+nav a{padding:4px 12px;border-radius:99px;text-decoration:none;color:var(--mut);font-weight:500;white-space:nowrap}
+nav a:hover{background:var(--bg);color:var(--ink)}
+@media(min-width:900px){nav{width:auto;order:0}}
+.pri,.ghost,.wa{font-weight:600;border:0;border-radius:99px;padding:9px 18px;cursor:pointer;text-decoration:none;display:inline-block}
+.pri{background:var(--ink);color:var(--bg)}
+.pri:disabled{opacity:.4;cursor:not-allowed}
+.ghost{background:transparent;border:1.5px solid var(--line)}
+.sm{padding:6px 14px;font-size:.9rem}
+.wa{background:var(--wa);color:#06361b}
+.hero{background:var(--sun);color:#101A3A;padding:56px 16px 64px}
+.hero>div,section{max-width:1080px;margin:auto}
+.hero h1{font-size:clamp(2.6rem,10vw,5.6rem);font-weight:800;max-width:11em}
+.hero p{max-width:34em;font-size:1.15rem;margin:16px 0 24px}
+.hero .pri{background:#101A3A;color:#fff}
+.hero .ghost{border-color:#101A3A}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.stk{display:flex;gap:12px;margin-top:36px;font-size:2.4rem}
+.stk span{background:#fff;border-radius:18px;padding:8px 14px;transform:rotate(-5deg)}
+.stk span:nth-child(2){transform:rotate(3deg);border-radius:32px}
+.stk span:nth-child(3){transform:rotate(-2deg)}
+section{padding:56px 16px}
+h2{font-size:clamp(1.8rem,5vw,2.6rem)}
+.lead{color:var(--mut);margin-bottom:24px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.pic{height:140px;border-radius:10px;display:grid;place-items:center;font-size:3.5rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto}
+.price{font:800 1.3rem 'Baloo Da 2',sans-serif}
+.ic{font-size:2rem}
+.pf{border-radius:26px;padding:24px;color:#101A3A;min-height:190px;display:flex;flex-direction:column;gap:6px}
+.pf .ic{font-size:3rem}
+.plan.hl{background:var(--sun);color:#101A3A;border-color:var(--sun)}
+.plan.hl .pri{background:#101A3A;color:#fff}
+.plan .price{font-size:2rem}
+.plan ul{list-style:none;padding:0;display:grid;gap:4px;margin-bottom:12px}
+.plan li::before{content:"✓ ";font-weight:800}
+.badge{align-self:flex-start;background:#101A3A;color:#fff;border-radius:99px;padding:0 10px;font-size:.85rem}
+details.card summary{font-weight:600;cursor:pointer}
+details.card p{color:var(--mut);margin-top:8px}
+.two{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);margin-bottom:10px}
+.pw{position:relative}.pw input{padding-right:48px}
+.eye{position:absolute;right:6px;top:0;bottom:0;margin:auto 0;width:38px;height:38px;border:0;border-radius:50%;background:none;cursor:pointer;font-size:1.2rem}
+.eye:hover{background:var(--line)}
+footer{text-align:center;color:var(--mut);padding:32px 16px 96px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:8;box-shadow:0 4px 16px #0004}
+#ov{position:fixed;inset:0;background:#0007;z-index:20;display:none}#ov.open{display:block}
+#dr{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--s);z-index:30;display:flex;flex-direction:column;gap:12px;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s}
+#dr.open{transform:none;visibility:visible}
+#items{flex:1;overflow-y:auto}
+.it{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.em{font-size:1.8rem}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:600;font-size:1.2rem}
+dialog{border:0;border-radius:18px;padding:22px;width:min(420px,92vw);background:var(--s);color:var(--ink);margin:auto}
+dialog::backdrop{background:#0007}
+dialog h3{font-size:1.5rem;margin-bottom:12px}
+.lnk{background:none;border:0;color:var(--mut);text-decoration:underline;cursor:pointer;margin-top:8px}
+#ts{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 18px;border-radius:99px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+#ts.on{opacity:1}
+[hidden]{display:none!important}
+.clr{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.clr input{width:64px;height:40px;padding:2px;margin:0}
+#adm{overflow-y:auto}
+.pic{overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}
+.th{width:44px;height:44px;object-fit:cover;border-radius:8px}
+.pv{width:100%;max-height:160px;object-fit:cover;border-radius:10px;margin-bottom:10px}
+.bi{width:100%;max-height:220px;object-fit:cover;border-radius:10px;margin-top:8px}
+details.card p{white-space:pre-line}
+</style><link rel="canonical" href="https://YOURDOMAIN.com/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#FFD23F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="hello bro">
+<meta property="og:title" content="hello bro — বাংলা ও English অনলাইন শপ">
+<meta property="og:description" content="hello bro — বাংলা ও English অনলাইন শপ। হেডফোন, ওয়াচ, জুতাসহ পণ্য কিনুন, ব্লগ পড়ুন, WhatsApp-এ যোগাযোগ করুন।">
+<meta property="og:url" content="https://YOURDOMAIN.com/">
+<meta property="og:locale" content="bn_BD">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "hello bro", "url": "https://YOURDOMAIN.com/", "inLanguage": ["bn", "en"]}, {"@type": "Organization", "name": "hello bro", "url": "https://YOURDOMAIN.com/", "contactPoint": {"@type": "ContactPoint", "telephone": "+8801785991092", "contactType": "customer service", "areaServed": "BD", "availableLanguage": ["Bengali", "English"]}}]}</script>
+</head>
+<body>
+<header>
+<a class="logo" href="#home">hello<span>bro</span></a>
+<div class="act">
+<button class="ghost sm" id="ab" hidden data-k="adm"></button>
+<button class="ghost sm" id="lg"></button>
+<button class="ghost sm" id="lo"></button>
+<button class="pri sm" id="ct" aria-label="Cart">🛒 <b id="cc">0</b></button>
+</div>
+<nav>
+<a href="#home" data-k="nh"></a><a href="#services" data-k="ns"></a><a href="#portfolio" data-k="np"></a><a href="#pricing" data-k="npr"></a><a href="#blog" data-k="nb"></a><a href="#contact" data-k="nc"></a>
+</nav>
+</header>
+
+<main>
+<noscript><section><h1>hello bro</h1><p>বাংলা ও English অনলাইন শপ। হেডফোন, স্মার্ট ওয়াচ, স্নিকার জুতা, ব্যাকপ্যাক, পাওয়ার ব্যাংক ও সানগ্লাস পাওয়া যায়। সারা দেশে ডেলিভারি, ক্যাশ অন ডেলিভারি ও সহজ রিটার্ন।</p><p>WhatsApp: +880 1785-991092</p><p>সাইটটি পুরোপুরি দেখতে JavaScript চালু করুন।</p></section></noscript>
+
+<div class="hero" id="home"><div>
+<h1 data-k="h1"></h1>
+<p data-k="sub"></p>
+<div class="btns"><a class="pri" href="#shop" data-k="shop"></a><a class="ghost" id="hw" target="_blank" rel="noopener" data-k="chat"></a></div>
+<div class="stk" aria-hidden="true"><span>🎧</span><span>👟</span><span>📱</span></div>
+</div></div>
+
+<section id="shop"><h2 data-k="t_pop"></h2><p class="lead" data-k="s_pop"></p><div class="grid" id="gp"></div></section>
+<section id="services"><h2 data-k="t_srv"></h2><p class="lead" data-k="s_srv"></p><div class="grid" id="gs"></div></section>
+<section id="portfolio"><h2 data-k="t_pf"></h2><p class="lead" data-k="s_pf"></p><div class="grid" id="gf"></div></section>
+<section id="pricing"><h2 data-k="t_pr"></h2><p class="lead" data-k="s_pr"></p><div class="grid" id="gl"></div></section>
+<section id="blog"><h2 data-k="t_bl"></h2><p class="lead" data-k="s_bl"></p><div class="grid" id="gb"></div></section>
+<section id="contact"><h2 data-k="t_ct"></h2><p class="lead" data-k="s_ct"></p>
+<div class="two">
+<div class="card"><form id="cf">
+<input name="n" data-p="f_n" required autocomplete="name">
+<input name="c" data-p="f_c" required autocomplete="email">
+<textarea name="m" rows="4" data-p="f_m" required></textarea>
+<button class="pri" data-k="send"></button></form>
+<div id="cok" hidden><p data-k="cthx"></p><br><a class="wa" id="wl" target="_blank" rel="noopener" data-k="wsend"></a></div></div>
+<div class="card"><h3>hello bro</h3><p>📍 ঢাকা, Bangladesh</p><p>💬 WhatsApp: +880 1785-991092</p><a class="wa" id="cw" target="_blank" rel="noopener" data-k="chat"></a></div>
+</div></section>
+</main>
+<footer data-k="foot"></footer>
+
+<a class="wa fab" id="fw" target="_blank" rel="noopener">💬 WhatsApp</a>
+<div id="ts" role="status"></div>
+<div id="ov"></div>
+<aside id="dr" aria-label="Cart">
+<div class="row"><h3 data-k="cart"></h3><button class="ghost sm" id="cx" data-k="close"></button></div>
+<div id="items"></div>
+<div class="tot"><span data-k="total"></span><span id="tot"></span></div>
+<button class="pri" id="co" data-k="co"></button>
+</aside>
+
+<dialog id="login"><h3 id="lt"></h3>
+<form id="lf">
+<input id="nm" data-p="f_n" autocomplete="name" hidden>
+<input id="em" type="email" data-p="l_e" required autocomplete="email">
+<div class="pw"><input id="pwd" type="password" data-p="l_p" required minlength="6" autocomplete="current-password"><button type="button" class="eye" id="eye" aria-pressed="false">👁️</button></div>
+<div class="btns"><button class="pri" id="lb"></button><button type="button" class="ghost" data-x="login" data-k="close"></button></div>
+</form>
+<button class="lnk" id="ls"></button></dialog>
+
+<dialog id="bdm"><h3 data-k="bl_t"></h3>
+<button type="button" class="lnk" style="margin:0 0 10px" data-sw="adm" data-k="sw_pr"></button>
+<form id="bf">
+<label for="bim" data-k="b_img"></label>
+<input id="bim" type="file" accept="image/*">
+<img class="pv" id="bpv" alt="" hidden>
+<button type="button" class="lnk" id="brm" data-k="a_rm" hidden></button>
+<input id="btb" data-p="b_tb" maxlength="120">
+<input id="bte" data-p="b_te" maxlength="120">
+<textarea id="bbb" rows="4" data-p="b_bb" maxlength="3000"></textarea>
+<textarea id="bbe" rows="4" data-p="b_be" maxlength="3000"></textarea>
+<div class="btns"><button class="pri" id="bs"></button><button type="button" class="ghost" id="bx" data-k="a_x" hidden></button><button type="button" class="ghost" data-x="bdm" data-k="close"></button></div>
+</form>
+<p class="lead" id="bm" role="status"></p>
+<div id="bl"></div></dialog>
+
+<dialog id="adm"><h3 data-k="adm_t"></h3>
+<button type="button" class="lnk" style="margin:0 0 10px" data-sw="bdm" data-k="sw_bl"></button>
+<form id="af">
+<label for="aim" data-k="a_img"></label>
+<input id="aim" type="file" accept="image/*">
+<img class="pv" id="apv" alt="" hidden>
+<button type="button" class="lnk" id="arm" data-k="a_rm" hidden></button>
+<input id="ae" data-p="a_e" maxlength="8">
+<input id="abn" data-p="a_bn" maxlength="80">
+<input id="aen" data-p="a_en" maxlength="80">
+<input id="ap" type="number" min="0" step="1" inputmode="numeric" data-p="a_p" required>
+<label class="clr"><span data-k="a_c"></span><input id="ac" type="color" value="#ffe3e3"></label>
+<div class="btns"><button class="pri" id="as"></button><button type="button" class="ghost" id="an" data-k="a_x" hidden></button><button type="button" class="ghost" data-x="adm" data-k="close"></button></div>
+</form>
+<p class="lead" id="am" role="status"></p>
+<div id="al"></div></dialog>
+
+<dialog id="pay"><h3 data-k="p_t"></h3>
+<form id="pf">
+<div class="tot"><span data-k="total"></span><span id="pt"></span></div><br>
+<input data-p="f_n" required autocomplete="name">
+<input type="tel" data-p="f_ph" required autocomplete="tel">
+<input data-p="f_a" required autocomplete="street-address">
+<select id="pm"></select>
+<div class="btns"><button class="pri" data-k="place"></button><button type="button" class="ghost" data-x="pay" data-k="close"></button></div>
+</form>
+<div id="pok" hidden><h3 data-k="ok"></h3><p><span data-k="ok2"></span> <b id="on"></b></p><br><button class="pri" data-x="pay" data-k="close"></button></div>
+</dialog>
+
+<script>
+const WA="8801785991092",$=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const D={
+nh:["হোম","Home"],ns:["সার্ভিস","Services"],np:["পোর্টফোলিও","Portfolio"],npr:["প্রাইসিং","Pricing"],nb:["ব্লগ","Blog"],nc:["যোগাযোগ","Contact"],
+login:["লগইন","Log in"],logout:["লগআউট","Log out"],
+h1:["হ্যালো ব্রো,<br>আজ কী লাগবে?","Hello bro,<br>what do you need today?"],
+sub:["সেরা দামে পছন্দের পণ্য, সারা দেশে বাসায় পৌঁছে দিই।","Good products at fair prices, delivered across Bangladesh."],
+shop:["কেনাকাটা করুন","Shop now"],chat:["WhatsApp-এ কথা বলুন","Chat on WhatsApp"],
+t_pop:["জনপ্রিয় পণ্য","Popular products"],s_pop:["আমাদের বাছাই করা কিছু পণ্য।","A few picks from our shelves."],
+add:["কার্টে যোগ করুন","Add to cart"],added:["কার্টে যোগ হয়েছে","Added to cart"],
+t_srv:["আমাদের সার্ভিস","What we offer"],s_srv:["কেনাকাটা হোক ঝামেলাহীন।","Shopping without the hassle."],
+t_pf:["পোর্টফোলিও","Portfolio"],s_pf:["আমাদের কালেকশন ও কাজের কিছু নমুনা।","Some of our collections and projects."],
+t_pr:["প্রাইসিং","Pricing"],s_pr:["মেম্বারশিপ বেছে নিন, ডেলিভারিতে সাশ্রয় করুন।","Pick a membership and save on delivery."],
+per:["/মাস","/month"],pop:["জনপ্রিয়","Popular"],pick:["প্ল্যান নিন","Choose plan"],free:["ফ্রি শুরু করুন","Start free"],
+t_bl:["ব্লগ","Blog"],s_bl:["কেনাকাটার টিপস ও খবর।","Shopping tips and news."],
+t_ct:["যোগাযোগ","Contact"],s_ct:["প্রশ্ন আছে? লিখুন, আমরা উত্তর দেব।","Have a question? Write to us."],
+f_n:["আপনার নাম","Your name"],f_c:["ফোন বা ইমেইল","Phone or email"],f_m:["আপনার বার্তা","Your message"],send:["বার্তা পাঠান","Send message"],
+cthx:["ধন্যবাদ! বার্তাটি পাঠাতে নিচের বাটনে চাপ দিন।","Thank you! Tap the button below to send it on WhatsApp."],wsend:["WhatsApp-এ পাঠান","Send on WhatsApp"],
+cart:["আপনার কার্ট","Your cart"],empty:["কার্ট খালি। কিছু যোগ করুন!","Your cart is empty. Add something!"],total:["মোট","Total"],co:["চেকআউট","Checkout"],close:["বন্ধ করুন","Close"],
+p_t:["পেমেন্ট","Payment"],f_ph:["ফোন নম্বর","Phone number"],f_a:["পূর্ণ ঠিকানা","Full address"],place:["অর্ডার নিশ্চিত করুন","Place order"],
+ok:["অর্ডার নিশ্চিত হয়েছে!","Order placed!"],ok2:["আমরা শীঘ্রই ফোনে যোগাযোগ করব। অর্ডার নম্বর:","We will call you soon. Order number:"],
+l_e:["ইমেইল","Email"],l_p:["পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর)","Password (6+ characters)"],
+lT:["লগইন","Log in"],rT:["অ্যাকাউন্ট খুলুন","Create account"],swR:["নতুন? অ্যাকাউন্ট খুলুন","New here? Create an account"],swL:["অ্যাকাউন্ট আছে? লগইন করুন","Have an account? Log in"],
+adm:["অ্যাডমিন","Admin"],adm_t:["পণ্য ম্যানেজ করুন","Manage products"],a_e:["ইমোজি (যেমন 👜)","Emoji (e.g. 👜)"],a_bn:["পণ্যের নাম (বাংলা)","Product name (Bengali)"],a_en:["পণ্যের নাম (English)","Product name (English)"],a_p:["দাম (টাকা)","Price (৳)"],a_c:["রং","Color"],a_a:["পণ্য যোগ করুন","Add product"],a_s:["পরিবর্তন সেভ করুন","Save changes"],a_x:["বাতিল","Cancel edit"],a_sure:["মুছবেন?","Delete?"],a_ok:["সেভ হয়েছে ✓","Saved ✓"],a_err:["সেভ হয়নি। আবার চেষ্টা করুন।","Could not save. Try again."],a_nm:["পণ্যের নাম দিন।","Enter a product name."],a_img:["পণ্যের ছবি (ঐচ্ছিক)","Product photo (optional)"],a_rm:["ছবি সরান","Remove photo"],a_up:["ছবি আপলোড হচ্ছে…","Uploading photo…"],a_ue:["ছবি আপলোড হয়নি। আবার চেষ্টা করুন।","Photo upload failed. Try again."],
+bl_t:["ব্লগ ম্যানেজ করুন","Manage blog"],sw_bl:["ব্লগ ম্যানেজ করুন →","Manage blog →"],sw_pr:["← পণ্য ম্যানেজ করুন","← Manage products"],b_tb:["শিরোনাম (বাংলা)","Title (Bengali)"],b_te:["শিরোনাম (English)","Title (English)"],b_bb:["লেখা (বাংলা)","Post (Bengali)"],b_be:["লেখা (English)","Post (English)"],b_a:["লেখা যোগ করুন","Add post"],b_nm:["শিরোনাম ও লেখা দুটোই দিন।","Enter a title and some text."],b_img:["লেখার ছবি (ঐচ্ছিক)","Post photo (optional)"],noposts:["এখন কোনো লেখা নেই।","No posts yet."],
+noprod:["এখন কোনো পণ্য নেই।","No products yet."],
+foot:["© 2026 hello bro। সর্বস্বত্ব সংরক্ষিত।","© 2026 hello bro. All rights reserved."]};
+let P=[
+{id:"p1",e:"🎧",c:"#FFD6D6",n:["ওয়্যারলেস হেডফোন","Wireless headphones"],p:1499},
+{id:"p2",e:"⌚",c:"#D6E8FF",n:["স্মার্ট ওয়াচ","Smart watch"],p:2499},
+{id:"p3",e:"👟",c:"#D9F5E3",n:["স্নিকার জুতা","Sneakers"],p:1899},
+{id:"p4",e:"🎒",c:"#FFE9C7",n:["ব্যাকপ্যাক","Backpack"],p:990},
+{id:"p5",e:"🔋",c:"#E8DDFB",n:["পাওয়ার ব্যাংক","Power bank"],p:1150},
+{id:"p6",e:"🕶️",c:"#D2F1F4",n:["সানগ্লাস","Sunglasses"],p:750}];
+const DEF=P;
+const PL=[
+{id:"pl0",n:["ফ্রি","Free"],p:0,f:[["১৫০০ টাকার বেশি অর্ডারে ফ্রি ডেলিভারি","Free delivery over ৳1,500"],["অর্ডার ট্র্যাকিং","Order tracking"]]},
+{id:"pl1",n:["প্লাস প্ল্যান","Plus plan"],p:199,hl:1,f:[["সব অর্ডারে ফ্রি ডেলিভারি","Free delivery on every order"],["৫% মেম্বার ছাড়","5% member discount"],["অগ্রাধিকার সাপোর্ট","Priority support"]]},
+{id:"pl2",n:["প্রো প্ল্যান","Pro plan"],p:499,f:[["প্লাসের সব সুবিধা","Everything in Plus"],["১০% মেম্বার ছাড়","10% member discount"],["সেলে আগাম প্রবেশ","Early sale access"]]}];
+const S=[
+["🚚",["দ্রুত ডেলিভারি","Fast delivery"],["ঢাকায় ২৪ ঘণ্টায়, সারা দেশে ২–৩ দিনে।","24 hours in Dhaka, 2–3 days nationwide."]],
+["💵",["ক্যাশ অন ডেলিভারি","Cash on delivery"],["পণ্য হাতে পেয়ে টাকা দিন।","Pay when the parcel reaches you."]],
+["↩️",["সহজ রিটার্ন","Easy returns"],["৭ দিনের মধ্যে ফেরত বা বদল।","Return or exchange within 7 days."]],
+["💬",["WhatsApp সাপোর্ট","WhatsApp support"],["অর্ডার নিয়ে যেকোনো প্রশ্নে মেসেজ দিন।","Message us about any order question."]]];
+const F=[
+["🎧","#FFD6D6",["টেক গ্যাজেট কালেকশন","Tech gadget collection"],["হেডফোন, ওয়াচ ও পাওয়ার ব্যাংক এক জায়গায়।","Headphones, watches and power banks in one place."]],
+["👟","#D6E8FF",["স্ট্রিটওয়্যার ও ফ্যাশন","Streetwear and fashion"],["জুতা, ব্যাগ ও সানগ্লাসের নতুন লাইনআপ।","A fresh lineup of shoes, bags and shades."]],
+["🤝","#D9F5E3",["ব্র্যান্ড পার্টনারশিপ","Brand partnerships"],["স্থানীয় ব্র্যান্ডের পণ্য অনলাইনে আনা।","Bringing local brands online."]]];
+const B=[
+[["অনলাইনে নিরাপদ কেনাকাটার টিপস","Tips for safe online shopping"],["বিক্রেতার রিভিউ দেখুন, ক্যাশ অন ডেলিভারি বেছে নিন, অর্ডারের স্ক্রিনশট রেখে দিন।","Check seller reviews, prefer cash on delivery and keep a screenshot of your order."]],
+[["সঠিক হেডফোন কীভাবে বাছবেন","How to choose the right headphones"],["ব্যবহার, ব্যাটারি লাইফ আর আরামের দিকটা আগে দেখুন; দাম তারপর।","Look at use, battery life and comfort first. Price comes after."]],
+[["মেম্বারশিপে কীভাবে সাশ্রয় হয়","How membership saves you money"],["ফ্রি ডেলিভারি আর ছাড় মিলিয়ে নিয়মিত ক্রেতারা মাসে বেশি বাঁচান।","Free delivery and member discounts add up for regular shoppers."]]];
+const BD=B.map((b,i)=>({id:"b"+(i+1),t:b[0],b:b[1],img:""}));let BL=BD;
+const M=[["বিকাশ","bKash"],["নগদ","Nagad"],["কার্ড","Card"],["ক্যাশ অন ডেলিভারি","Cash on delivery"]];
+const A=()=>[...P,...PL];
+let L="bn",cart={},user=null,reg=false;
+const x=a=>a[L=="bn"?0:1],fm=n=>"৳"+n.toLocaleString(L=="bn"?"bn-BD":"en-US");
+try{const s=JSON.parse(localStorage.getItem("hb")||"{}");cart=s.cart||{};user=s.user||null;if(s.lang)L=s.lang}catch(e){}
+
+function save(){try{localStorage.setItem("hb",JSON.stringify({cart,user,lang:L}))}catch(e){}}
+function toast(m){const t=$("#ts");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),1600)}
+function lists(){
+$("#gp").innerHTML=!P.length?`<p class="lead">${x(D.noprod)}</p>`:P.map(p=>`<article class="card"><div class="pic" style="background:${esc(p.c)}">${p.img?`<img src="/_blob/${p.img}" alt="">`:esc(p.e)}</div><h3>${esc(x(p.n))}</h3><div class="row"><span class="price">${fm(p.p)}</span><button class="pri sm" data-add="${p.id}">${x(D.add)}</button></div></article>`).join("");
+$("#gs").innerHTML=S.map(s=>`<div class="card"><span class="ic">${s[0]}</span><h3>${x(s[1])}</h3><p>${x(s[2])}</p></div>`).join("");
+$("#gf").innerHTML=F.map(f=>`<div class="pf" style="background:${f[1]}"><span class="ic">${f[0]}</span><h3>${x(f[2])}</h3><p>${x(f[3])}</p></div>`).join("");
+$("#gl").innerHTML=PL.map(p=>`<div class="card plan${p.hl?" hl":""}">${p.hl?`<span class="badge">${x(D.pop)}</span>`:""}<h3>${x(p.n)}</h3><div><span class="price">${fm(p.p)}</span>${p.p?x(D.per):""}</div><ul>${p.f.map(f=>`<li>${x(f)}</li>`).join("")}</ul>${p.p?`<button class="pri" data-add="${p.id}">${x(D.pick)}</button>`:`<button class="pri" data-x="open">${x(D.free)}</button>`}</div>`).join("");
+$("#gb").innerHTML=BL.length?BL.map(b=>`<details class="card"><summary>${esc(x(b.t))}</summary>${b.img?`<img class="bi" src="/_blob/${b.img}" alt="">`:""}<p>${esc(x(b.b))}</p></details>`).join(""):`<p class="lead">${x(D.noposts)}</p>`}
+function cartUI(){
+const ids=Object.keys(cart).filter(k=>A().find(a=>a.id==k));let tot=0,n=0;
+$("#items").innerHTML=ids.length?ids.map(id=>{const i=A().find(a=>a.id==id),q=cart[id];tot+=i.p*q;n+=q;return `<div class="it"><span class="em">${i.img?`<img class="th" src="/_blob/${i.img}" alt="">`:esc(i.e||"⭐")}</span><div><b>${esc(x(i.n))}</b><br><small>${fm(i.p*q)}</small></div><div class="qty"><button data-q="${id}|-1" aria-label="−">−</button><span>${q}</span><button data-q="${id}|1" aria-label="+">+</button></div></div>`}).join(""):`<p class="lead">${x(D.empty)}</p>`;
+$("#cc").textContent=n;$("#tot").textContent=$("#pt").textContent=fm(tot);$("#co").disabled=!n;save()}
+function apply(){
+document.documentElement.lang=L;
+$$("[data-k]").forEach(e=>e.innerHTML=x(D[e.dataset.k]));
+$$("[data-p]").forEach(e=>{const v=x(D[e.dataset.p]);e.placeholder=v;e.setAttribute("aria-label",v)});
+$("#lg").textContent=L=="bn"?"English":"বাংলা";
+$("#lo").textContent=user?x(D.logout)+" ("+user+")":x(D.login);
+$("#lt").textContent=$("#lb").textContent=x(D[reg?"rT":"lT"]);
+$("#ls").textContent=x(D[reg?"swL":"swR"]);$("#nm").hidden=!reg;$("#eye").setAttribute("aria-label",L=="bn"?"পাসওয়ার্ড দেখান বা লুকান":"Show or hide password");
+const v=$("#pm").value||0;$("#pm").innerHTML=M.map((m,i)=>`<option value="${i}">${x(m)}</option>`).join("");$("#pm").value=v;
+const w="https://wa.me/"+WA+"?text="+encodeURIComponent(L=="bn"?"হ্যালো ব্রো!":"Hello bro!");
+["#hw","#cw","#fw"].forEach(s=>$(s).href=w);
+lists();cartUI();admL();bL()}
+const drawer=o=>{$("#dr").classList.toggle("open",o);$("#ov").classList.toggle("open",o)};
+document.addEventListener("click",e=>{
+const a=e.target.closest("[data-add]");
+if(a){const id=a.dataset.add;cart[id]=(cart[id]||0)+1;cartUI();toast(x(D.added));return}
+const q=e.target.closest("[data-q]");
+if(q){const[id,d]=q.dataset.q.split("|");cart[id]+=+d;if(cart[id]<1)delete cart[id];cartUI();return}
+const c=e.target.closest("[data-x]");
+if(c){if(c.dataset.x=="open")$("#login").showModal();else $("#"+c.dataset.x).close()}});
+$("#ct").onclick=()=>drawer(true);$("#cx").onclick=$("#ov").onclick=()=>drawer(false);
+document.addEventListener("keydown",e=>{if(e.key=="Escape")drawer(false)});
+$("#lg").onclick=()=>{L=L=="bn"?"en":"bn";apply()};
+$("#lo").onclick=()=>{if(user){user=null;apply()}else $("#login").showModal()};
+$("#ls").onclick=()=>{reg=!reg;apply()};
+$("#lf").onsubmit=e=>{e.preventDefault();user=($("#nm").value||$("#em").value.split("@")[0]).trim()||"user";$("#login").close();e.target.reset();apply()};
+$("#co").onclick=()=>{drawer(false);$("#pf").hidden=false;$("#pok").hidden=true;$("#pay").showModal()};
+$("#pf").onsubmit=e=>{e.preventDefault();$("#on").textContent="HB-"+(1000+Math.floor(Math.random()*9000));cart={};cartUI();e.target.reset();e.target.hidden=true;$("#pok").hidden=false};
+$("#cf").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+$("#wl").href="https://wa.me/"+WA+"?text="+encodeURIComponent(f.get("n")+" ("+f.get("c")+"): "+f.get("m"));
+e.target.hidden=true;$("#cok").hidden=false};
+$("#eye").onclick=()=>{const p=$("#pwd"),s=p.type=="password";p.type=s?"text":"password";$("#eye").textContent=s?"🙈":"👁️";$("#eye").setAttribute("aria-pressed",s)};
+$("#lf").onreset=()=>{$("#pwd").type="password";$("#eye").textContent="👁️";$("#eye").setAttribute("aria-pressed",false)};
+let live=[],LIVE=false,DB=null,AS=null,pimg="",ADM=false,eid=null,busy=false,seeded=false,rdy=false;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),okc=c=>/^#[0-9a-f]{6}$/i.test(c)?c:"#FFE3E3";
+function sync(){P=(LIVE||live.length)?live:DEF;if(rdy)Object.keys(cart).forEach(k=>{if(!A().find(a=>a.id==k))delete cart[k]});lists();cartUI();admL()}
+function admL(){if(!ADM)return;
+$("#as").textContent=x(D[eid?"a_s":"a_a"]);$("#an").hidden=!eid;
+$("#al").innerHTML=P.map(p=>`<div class="it"><span class="em">${p.img?`<img class="th" src="/_blob/${p.img}" alt="">`:esc(p.e)}</span><div><b>${esc(x(p.n))}</b><br><small>${fm(p.p)}</small></div><div class="qty"><button class="ghost sm" data-ed="${esc(p.id)}" aria-label="Edit">✏️</button><button class="ghost sm" data-del="${esc(p.id)}" aria-label="Delete">🗑️</button></div></div>`).join("")}
+async function ensure(){if(LIVE||live.length||seeded)return;
+await DB.doc("meta/shop").set({live:true});
+for(let i=0;i<DEF.length;i++){const p=DEF[i];await DB.doc("products/"+p.id).set({e:p.e,c:p.c,bn:p.n[0],en:p.n[1],p:p.p,o:i})}
+seeded=true}
+async function run(f){if(busy||!DB)return;busy=true;$("#am").textContent="…";
+try{await ensure();await f();$("#am").textContent=x(D.a_ok)}catch(e){$("#am").textContent=x(D.a_err)}
+busy=false}
+function pv(id){pimg=id||"";$("#apv").hidden=$("#arm").hidden=!pimg;if(pimg)$("#apv").src="/_blob/"+pimg}
+function rf(){eid=null;$("#af").reset();$("#ac").value="#ffe3e3";pv("");admL()}
+$("#ab").onclick=()=>{$("#am").textContent="";admL();$("#adm").showModal()};
+$("#an").onclick=rf;
+$("#af").onsubmit=e=>{e.preventDefault();
+const bn=$("#abn").value.trim(),en=$("#aen").value.trim();
+if(!bn&&!en){$("#am").textContent=x(D.a_nm);return}
+const d={e:$("#ae").value.trim()||"🛍️",c:$("#ac").value,img:pimg,bn:bn||en,en:en||bn,p:Math.max(0,Math.round(+$("#ap").value||0))},id=eid;
+run(async()=>{if(id)await DB.doc("products/"+id).update(d);else await DB.collection("products").add({...d,o:Date.now()});rf()})};
+document.addEventListener("click",e=>{
+const ed=e.target.closest("[data-ed]");
+if(ed){const p=P.find(q=>q.id==ed.dataset.ed);if(p){eid=p.id;$("#ae").value=p.e;$("#abn").value=p.n[0];$("#aen").value=p.n[1];$("#ap").value=p.p;$("#ac").value=p.c;pv(p.img);$("#am").textContent="";admL();$("#adm").scrollTop=0}return}
+const dl=e.target.closest("[data-del]");
+if(dl){if(dl.dataset.arm){const id=dl.dataset.del;run(()=>DB.doc("products/"+id).delete())}else{dl.dataset.arm=1;dl.textContent=x(D.a_sure);setTimeout(()=>{delete dl.dataset.arm;dl.textContent="🗑️"},3000)}}});
+(async()=>{
+if(!window.claude)return;
+const[u,db]=await Promise.all([claude.use("user"),claude.use("db")]);
+if(!db)return;DB=db;
+try{ADM=!!(u&&await u.isOwner())}catch(e){}
+$("#ab").hidden=!ADM;if(ADM)claude.use("assets").then(a=>{AS=a},()=>{});
+db.collection("products").onSnapshot(s=>{live=s.docs.map(d=>{const v=d.data()||{};return{id:d.id,e:String(v.e||"🛍️"),c:okc(v.c),n:[String(v.bn||v.en||""),String(v.en||v.bn||"")],p:Math.max(0,Number(v.p)||0),img:/^[0-9a-f]{32}$/.test(v.img)?v.img:"",o:Number(v.o)||0}}).sort((a,b)=>a.o-b.o);if(!s.metadata.fromCache)rdy=true;sync()},()=>{});
+db.doc("meta/shop").onSnapshot(s=>{LIVE=s.exists;sync()},()=>{});
+db.collection("posts").onSnapshot(s=>{plive=s.docs.map(d=>{const v=d.data()||{};return{id:d.id,t:[String(v.tb||v.te||""),String(v.te||v.tb||"")],b:[String(v.bb||v.be||""),String(v.be||v.bb||"")],img:/^[0-9a-f]{32}$/.test(v.img)?v.img:"",o:Number(v.o)||0}}).sort((a,b)=>a.o-b.o);bsync()},()=>{});
+db.doc("meta/blog").onSnapshot(s=>{PLIVE=s.exists;bsync()},()=>{});
+})().catch(()=>{});
+function shrink(f){return new Promise((ok,no)=>{const r=new FileReader();r.onerror=no;r.onload=()=>{const im=new Image();im.onerror=no;im.onload=()=>{const k=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement("canvas"),g=c.getContext("2d");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);c.toBlob(b=>b?ok(b):no(),"image/jpeg",.82)};im.src=r.result};r.readAsDataURL(f)})}
+$("#aim").onchange=async e=>{const f=e.target.files[0];if(!f)return;
+if(!AS){$("#am").textContent=x(D.a_ue);return}
+$("#am").textContent=x(D.a_up);$("#as").disabled=true;
+try{const r=await AS.upload(await shrink(f));pv(r.id);$("#am").textContent=""}catch(er){$("#am").textContent=x(D.a_ue)}
+$("#as").disabled=false;e.target.value=""};
+$("#arm").onclick=()=>pv("");
+let plive=[],PLIVE=false,bid=null,bimg="",bseed=false;
+function bsync(){BL=(PLIVE||plive.length)?plive:BD;lists();bL()}
+function bL(){if(!ADM)return;
+$("#bs").textContent=x(D[bid?"a_s":"b_a"]);$("#bx").hidden=!bid;
+$("#bl").innerHTML=BL.map(b=>`<div class="it"><span class="em">${b.img?`<img class="th" src="/_blob/${b.img}" alt="">`:"📝"}</span><div><b>${esc(x(b.t))}</b></div><div class="qty"><button class="ghost sm" data-bed="${esc(b.id)}" aria-label="Edit">✏️</button><button class="ghost sm" data-bdel="${esc(b.id)}" aria-label="Delete">🗑️</button></div></div>`).join("")}
+async function bens(){if(PLIVE||plive.length||bseed)return;
+await DB.doc("meta/blog").set({live:true});
+for(let i=0;i<BD.length;i++){const b=BD[i];await DB.doc("posts/"+b.id).set({tb:b.t[0],te:b.t[1],bb:b.b[0],be:b.b[1],img:"",o:i})}
+bseed=true}
+async function brun(f){if(busy||!DB)return;busy=true;$("#bm").textContent="…";
+try{await bens();await f();$("#bm").textContent=x(D.a_ok)}catch(e){$("#bm").textContent=x(D.a_err)}
+busy=false}
+function bpv(id){bimg=id||"";$("#bpv").hidden=$("#brm").hidden=!bimg;if(bimg)$("#bpv").src="/_blob/"+bimg}
+function brf(){bid=null;$("#bf").reset();bpv("");bL()}
+$("#bx").onclick=brf;$("#brm").onclick=()=>bpv("");
+$("#bf").onsubmit=e=>{e.preventDefault();
+const tb=$("#btb").value.trim(),te=$("#bte").value.trim(),bb=$("#bbb").value.trim(),be=$("#bbe").value.trim();
+if(!(tb||te)||!(bb||be)){$("#bm").textContent=x(D.b_nm);return}
+const d={tb:tb||te,te:te||tb,bb:bb||be,be:be||bb,img:bimg},id=bid;
+brun(async()=>{if(id)await DB.doc("posts/"+id).update(d);else await DB.collection("posts").add({...d,o:Date.now()});brf()})};
+$("#bim").onchange=async e=>{const f=e.target.files[0];if(!f)return;
+if(!AS){$("#bm").textContent=x(D.a_ue);return}
+$("#bm").textContent=x(D.a_up);$("#bs").disabled=true;
+try{const r=await AS.upload(await shrink(f));bpv(r.id);$("#bm").textContent=""}catch(er){$("#bm").textContent=x(D.a_ue)}
+$("#bs").disabled=false;e.target.value=""};
+document.addEventListener("click",e=>{
+const ed=e.target.closest("[data-bed]");
+if(ed){const b=BL.find(q=>q.id==ed.dataset.bed);if(b){bid=b.id;$("#btb").value=b.t[0];$("#bte").value=b.t[1];$("#bbb").value=b.b[0];$("#bbe").value=b.b[1];bpv(b.img);$("#bm").textContent="";bL();$("#bdm").scrollTop=0}return}
+const dl=e.target.closest("[data-bdel]");
+if(dl){if(dl.dataset.arm){const id=dl.dataset.bdel;brun(()=>DB.doc("posts/"+id).delete())}else{dl.dataset.arm=1;dl.textContent=x(D.a_sure);setTimeout(()=>{delete dl.dataset.arm;dl.textContent="🗑️"},3000)}return}
+const sw=e.target.closest("[data-sw]");
+if(sw){$("#adm").close();$("#bdm").close();$("#"+sw.dataset.sw).showModal()}});
+apply();
+</script>
+</body></html>
